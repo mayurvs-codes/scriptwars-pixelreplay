@@ -4,7 +4,11 @@ Script Wars 2026 · Task 02 · Pure vanilla HTML, CSS and JavaScript. No librari
 
 **Live demo:** https://mayurvs-codes.github.io/scriptwars-pixelreplay/  
 
-![Screenshot](docs/screenshot.png)
+**Screenshots:**
+
+| Drawing with undo history | Time-lapse replay running |
+|---|---|
+| ![Drawing](docs/drawing.png) | ![Replay](docs/replay.png) |
 
 
 ## Features
