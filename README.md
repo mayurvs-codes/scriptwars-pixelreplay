@@ -2,8 +2,10 @@
 
 Script Wars 2026 · Task 02 · Pure vanilla HTML, CSS and JavaScript. No libraries, no canvas needed for drawing (the board is 256 DOM cells).
 
-**Live demo:** _add URL after deploy_  
-**Screenshots:** see `docs/`
+**Live demo:** https://mayurvs-codes.github.io/scriptwars-pixelreplay/  
+
+![Screenshot](docs/screenshot.png)
+
 
 ## Features
 - 16×16 CSS Grid board with click and click-and-drag painting, 16-colour palette, custom colour picker, Eraser, and a Paint Bucket (flood fill).
